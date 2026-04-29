@@ -1,0 +1,14 @@
+This repository uses different licenses for documentation and code.
+
+Documentation
+- `README.md`
+- `tutorial-step*.md`
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+See `LICENSE-DOCS` for details.
+
+Code and other files
+- All files other than the documentation listed above, unless otherwise noted
+
+License: MIT License
+See `LICENSE-CODE` for details.

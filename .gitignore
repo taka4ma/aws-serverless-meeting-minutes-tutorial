@@ -1,0 +1,9 @@
+function.zip
+package/*
+!package/.gitkeep
+aws-config/dummyS3Event.json
+aws-config/policy.json
+response.json
+__pycache__/
+*.pyc
+
